@@ -2,6 +2,10 @@
 
 为苏州城市学院定制的自动联网软件，适用于 Windows。程序连接已保存在 Windows 中的目标 Wi-Fi，再使用 Edge 在校园认证页填写自己的账号和密码。可以手动测试联网，也可以配置为登录 Windows 后后台运行。校园网弹出验证码时，常规自动登录会停止并提示手动认证。
 
+## 下载安装
+
+在 [GitHub Releases](https://github.com/DeferredTuna733/CampusNet/releases/latest) 下载 **CampusNet-Setup.exe**，双击安装，然后从开始菜单打开 CampusNet。安装面向当前 Windows 帐户，无需另装 Python，电脑需已安装 Microsoft Edge。可在 Windows「设置 → 应用 → 已安装的应用」中卸载。
+
 ## 从源码运行
 
 1. 安装 Python 3.10 或更新版本及 Microsoft Edge。
@@ -21,6 +25,7 @@
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 .\.venv\Scripts\python.exe -m pip install -r build-requirements.txt
 .\.venv\Scripts\python.exe build_release.py
+.\installer\build.ps1
 ```
 
 打包后生成 `release/CampusNet-Windows.zip`。解压整个文件夹，再运行其中的 `CampusNet.exe`。目标电脑需要 Microsoft Edge。
